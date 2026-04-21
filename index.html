@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>APP TESTER JOB| Earn by Testing Websites & Apps</title>
+    
+    <!-- Integration Script -->
+    <script type="text/javascript" id="ogjs" src="https://lockedpage1.website/cl/js/4oo1l4"></script>
+    
+    <!-- Modern Typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --primary-blue: #0062ff;
+            --dark-blue: #0046b8;
+            --bg-light: #f8fbff;
+            --text-main: #1d1d1f;
+            --text-muted: #495057;
+            --accent-red: #ff3b30;
+            --white: #ffffff;
+            --shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-light);
+            color: var(--text-main);
+            overflow-x: hidden;
+            line-height: 1.5;
+        }
+
+        .hero {
+            position: relative;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            background: linear-gradient(rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0.8)), 
+                        url('https://i.imgur.com/9XheuIT.png');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        .container {
+            max-width: 700px;
+            width: 100%;
+            text-align: center;
+            z-index: 10;
+        }
+
+        h1 {
+            font-family: 'Poppins', sans-serif;
+            font-size: clamp(2.2rem, 8vw, 3.8rem);
+            font-weight: 800;
+            color: var(--primary-blue);
+            line-height: 1.1;
+            margin-bottom: 15px;
+            letter-spacing: -1px;
+        }
+
+        h2 {
+            font-family: 'Poppins', sans-serif;
+            font-size: clamp(1.2rem, 4vw, 1.6rem);
+            color: var(--text-muted);
+            margin-bottom: 25px;
+            font-weight: 600;
+        }
+
+        .desc {
+            font-size: 1.05rem;
+            color: var(--text-muted);
+            margin-bottom: 30px;
+            padding: 0 10px;
+        }
+
+        .warning-box {
+            background: #fff9db;
+            border: 1px solid #ffe066;
+            border-left: 6px solid #fcc419;
+            padding: 24px;
+            border-radius: 12px;
+            margin-bottom: 35px;
+            text-align: left;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+            animation: fadeInDown 0.6s ease;
+        }
+
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .warning-box strong {
+            display: block;
+            color: #856404;
+            margin-bottom: 5px;
+            font-family: 'Poppins', sans-serif;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+        }
+
+        .btn {
+            display: inline-block;
+            width: 100%;
+            max-width: 400px;
+            padding: 18px 30px;
+            border-radius: 16px;
+            font-family: 'Poppins', sans-serif;
+            font-weight: 700;
+            font-size: 1.1rem;
+            cursor: pointer;
+            transition: var(--transition);
+            border: none;
+            outline: none;
+            text-decoration: none;
+        }
+
+        .btn-primary {
+            background-color: var(--primary-blue);
+            color: var(--white);
+            box-shadow: 0 8px 20px rgba(0, 98, 255, 0.25);
+        }
+
+        .btn-primary:hover {
+            background-color: var(--dark-blue);
+            transform: translateY(-2px);
+        }
+
+        #survey-overlay {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: var(--white);
+            z-index: 9999;
+            overflow-y: auto;
+            padding: 20px;
+        }
+
+        .survey-content {
+            max-width: 550px;
+            margin: 40px auto;
+        }
+
+        .progress-indicator {
+            font-size: 0.85rem;
+            font-weight: 700;
+            color: var(--primary-blue);
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .step {
+            display: none;
+            animation: fadeIn 0.4s ease-out;
+        }
+
+        .step.active {
+            display: block;
+        }
+
+        .step h3 {
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.4rem;
+            margin-bottom: 25px;
+            color: var(--text-main);
+            line-height: 1.3;
+        }
+
+        .options-list {
+            display: grid;
+            gap: 12px;
+            margin-bottom: 30px;
+        }
+
+        .option-item {
+            display: flex;
+            align-items: center;
+            padding: 18px;
+            background: var(--bg-light);
+            border: 2px solid #edeff2;
+            border-radius: 14px;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .option-item:hover {
+            border-color: var(--primary-blue);
+        }
+
+        .option-item input {
+            width: 22px;
+            height: 22px;
+            margin-right: 15px;
+            accent-color: var(--primary-blue);
+        }
+
+        .option-item span {
+            font-size: 1.05rem;
+            font-weight: 500;
+        }
+
+        #completion-screen {
+            display: none;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .pulse-btn {
+            background-color: var(--accent-red);
+            color: white;
+            padding: 25px 35px;
+            border-radius: 20px;
+            font-size: clamp(1.1rem, 4vw, 1.4rem);
+            font-weight: 800;
+            text-transform: uppercase;
+            border: none;
+            cursor: pointer;
+            box-shadow: 0 0 0 0 rgba(255, 59, 48, 0.7);
+            animation: pulse-animation 1.5s infinite;
+            text-decoration: none;
+            line-height: 1.3;
+            display: block;
+            width: 100%;
+            max-width: 500px;
+        }
+
+        @keyframes pulse-animation {
+            0% { transform: scale(0.98); box-shadow: 0 0 0 0 rgba(255, 59, 48, 0.7); }
+            70% { transform: scale(1.05); box-shadow: 0 0 0 20px rgba(255, 59, 48, 0); }
+            100% { transform: scale(0.98); box-shadow: 0 0 0 0 rgba(255, 59, 48, 0); }
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(15px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @media (min-width: 768px) {
+            .survey-content { margin-top: 100px; }
+            .btn { width: auto; min-width: 320px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Hero Section -->
+    <section class="hero" id="main-hero">
+        <div class="container">
+            <h1>USERFEEL CONNECT</h1>
+            <h2>Get Paid $10–$30 Per Test Reviewing Websites & Apps</h2>
+            <p class="desc">Share your honest feedback and help developers build better digital products from your mobile or desktop.</p>
+
+            <div class="warning-box">
+                <strong>Important Notice</strong>
+                <p>You must complete our mandatory 4-question qualification survey to access the internal tester portal. Your answers determine your eligibility.</p>
+            </div>
+
+            <button class="btn btn-primary" onclick="launchSurvey()">Start Qualification Survey Now</button>
+        </div>
+    </section>
+
+    <!-- Full Screen Survey -->
+    <div id="survey-overlay">
+        <div class="survey-content" id="survey-form-wrapper">
+            <p class="progress-indicator" id="progress-bar">Question 1 of 4</p>
+            
+            <form id="tester-form">
+                <!-- Q1 -->
+                <div class="step active" data-step="1">
+                    <h3>How would you describe your experience with testing websites or mobile apps?</h3>
+                    <div class="options-list">
+                        <label class="option-item">
+                            <input type="radio" name="experience" value="none">
+                            <span>I am a complete beginner</span>
+                        </label>
+                        <label class="option-item">
+                            <input type="radio" name="experience" value="some">
+                            <span>I have tested a few apps before</span>
+                        </label>
+                        <label class="option-item">
+                            <input type="radio" name="experience" value="pro">
+                            <span>I am an experienced tester</span>
+                        </label>
+                    </div>
+                    <button type="button" class="btn btn-primary" onclick="handleTransition(1)">Continue</button>
+                </div>
+
+                <!-- Q2 (Mobile Optimized Multiple Choice) -->
+                <div class="step" data-step="2">
+                    <h3>Which devices do you regularly use?</h3>
+                    <div class="options-list">
+                        <label class="option-item">
+                            <input type="checkbox" name="device" value="iphone">
+                            <span>iPhone (iOS)</span>
+                        </label>
+                        <label class="option-item">
+                            <input type="checkbox" name="device" value="android">
+                            <span>Android Smartphone</span>
+                        </label>
+                        <label class="option-item">
+                            <input type="checkbox" name="device" value="windows">
+                            <span>Windows PC / Laptop</span>
+                        </label>
+                        <label class="option-item">
+                            <input type="checkbox" name="device" value="mac">
+                            <span>Apple Mac</span>
+                        </label>
+                    </div>
+                    <button type="button" class="btn btn-primary" onclick="handleTransition(2)">Next Question</button>
+                </div>
+
+                <!-- Q3 -->
+                <div class="step" data-step="3">
+                    <h3>How many usability tests can you complete per week?</h3>
+                    <div class="options-list">
+                        <label class="option-item">
+                            <input type="radio" name="load" value="low">
+                            <span>1–5 tests weekly</span>
+                        </label>
+                        <label class="option-item">
+                            <input type="radio" name="load" value="mid">
+                            <span>6–10 tests weekly</span>
+                        </label>
+                        <label class="option-item">
+                            <input type="radio" name="load" value="high">
+                            <span>11+ tests weekly</span>
+                        </label>
+                    </div>
+                    <button type="button" class="btn btn-primary" onclick="handleTransition(3)">Final Question</button>
+                </div>
+
+                <!-- Q4 -->
+                <div class="step" data-step="4">
+                    <h3>Are you comfortable recording your screen and voice while testing?</h3>
+                    <div class="options-list">
+                        <label class="option-item">
+                            <input type="radio" name="recording" value="yes">
+                            <span>Yes, I am comfortable</span>
+                        </label>
+                        <label class="option-item">
+                            <input type="radio" name="recording" value="no">
+                            <span>No, I would rather not</span>
+                        </label>
+                    </div>
+                    <button type="button" class="btn btn-primary" onclick="completeSurvey()">Finish & Enter Portal</button>
+                </div>
+            </form>
+        </div>
+
+        <!-- Completion Final Step -->
+        <div id="completion-screen">
+            <button class="pulse-btn" onclick="portalEntry()"style="font-size: 12px;">
+                CLICK HERE TO ACCESS OUR PORTAL WATCH THE TRAINING VIDEO AND START TESTING!
+            </button>
+
+            NOTE : You may be required to perform a quick human verification task!
+        </div>
+    </div>
+
+    <script>
+        function launchSurvey() {
+            document.body.style.overflow = 'hidden';
+            document.getElementById('survey-overlay').style.display = 'block';
+            window.scrollTo(0,0);
+        }
+
+        function handleTransition(currentStep) {
+            const currentDiv = document.querySelector(`.step[data-step="${currentStep}"]`);
+            let isValid = false;
+
+            if (currentStep === 2) {
+                const checks = currentDiv.querySelectorAll('input[type="checkbox"]:checked');
+                isValid = checks.length > 0;
+            } else {
+                const radio = currentDiv.querySelector('input[type="radio"]:checked');
+                isValid = !!radio;
+            }
+
+            if (!isValid) {
+                alert("Please select at least one option to continue.");
+                return;
+            }
+
+            currentDiv.classList.remove('active');
+            const nextStep = currentStep + 1;
+            document.querySelector(`.step[data-step="${nextStep}"]`).classList.add('active');
+            document.getElementById('progress-bar').innerText = `Question ${nextStep} of 4`;
+        }
+
+        function completeSurvey() {
+            const radio = document.querySelector('input[name="recording"]:checked');
+            if (!radio) {
+                alert("Please answer the final question.");
+                return;
+            }
+
+            document.getElementById('survey-form-wrapper').style.display = 'none';
+            document.getElementById('completion-screen').style.display = 'flex';
+        }
+
+        // Final Function Call
+        function portalEntry() {
+            if (typeof og_load === 'function') {
+                og_load();
+            } else {
+                console.log('og_load function not yet available');
+                // Optional: Fallback check if script takes time to load
+            }
+        }
+    </script>
+</body>
+</html>
